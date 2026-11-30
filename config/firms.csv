@@ -1,0 +1,16 @@
+reporter_id,firm,legal_entity,entity_type,include_in_core,report_page,notes
+CDRG,Citadel Securities,Citadel Securities LLC,Wholesaler,true,https://www.citadelsecurities.com/rule-605-606-statements,Use the 'OTC Market Maker' column (605a1 txt = detailed; 605a2 csv = summary). Legacy IDs look like TCDRG202607
+NITE,Virtu,Virtu Americas LLC,Wholesaler,true,https://www.virtu.com/about/transparency/rule-605-and-606-reporting/,Main Virtu wholesaling MPID
+VIRT,Virtu,Virtu Americas LLC (ex Virtu Financial BD),Wholesaler,true,https://www.virtu.com/about/transparency/rule-605-and-606-reporting/,Virtu says VIRT and NITE belong to the same market center; rolled up into firm = Virtu
+NITQ,Virtu,Virtu Americas LLC,Unknown - inspect,false,https://www.virtu.com/about/transparency/rule-605-and-606-reporting/,Purpose not confirmed; excluded until we see what it contains
+KCGM,Virtu,Virtu Americas LLC,Likely ATS,false,https://www.virtu.com/about/transparency/rule-605-and-606-reporting/,Name suggests the MatchIt ATS (unconfirmed); institutional venue - excluded
+ITGP,Virtu,Virtu Americas LLC,Likely ATS,false,https://www.virtu.com/about/transparency/rule-605-and-606-reporting/,Name suggests the POSIT ATS (unconfirmed); institutional venue - excluded
+HRTF,Hudson River Trading,HRT Financial LP,Wholesaler,true,https://www.hudsonrivertrading.com/rule605/,HRT labels this its Wholesale Market Maker
+HRTS,Hudson River Trading,HRT Financial LP,Single dealer platform,false,https://www.hudsonrivertrading.com/rule605/,HRT labels this its Single Dealer Platform - excluded
+JNST,Jane Street,Jane Street Capital LLC,Wholesaler,true,https://www.janestreet.com/execution-quality-reports/,Use the 'August 2026 Onward' section
+JSJX,Jane Street,Jane Street Capital LLC,Single dealer platform,false,https://www.janestreet.com/execution-quality-reports/,FINRA lists JSJX as a Single Dealer Trading System - excluded
+ETMM,Susquehanna (SIG),G1 Execution Services LLC,Wholesaler,true,https://sig.com/disclosures/g1x-sec-rule-605-reports/,SIG's 'G1X - SEC Rule 605 Report'
+G1X,Susquehanna (SIG),G1 Execution Services LLC,Wholesaler,true,https://sig.com/disclosures/g1x-sec-rule-605-reports/,Alias in case files use G1X instead of ETMM
+SOHW,Two Sigma,Two Sigma Securities LLC,Wholesaler,true,https://public.s3.com/rule605/soho/,New-format wholesale code (inferred from W/S naming and the much larger file)
+SOHS,Two Sigma,Two Sigma Securities LLC,Likely single dealer platform,false,https://public.s3.com/rule605/soho/,Small file (summary csv is 256 bytes) - excluded
+SOHO,Two Sigma,Two Sigma Securities LLC,Wholesaler (legacy ID),true,https://public.s3.com/rule605/soho/,Pre-August-2026 reports (TSOHO*.zip / .dat)
